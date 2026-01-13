@@ -1,3 +1,4 @@
+```text
                    R-Type Network Protocol Specification
 
 Status of This Memo
@@ -222,3 +223,4 @@ Class Diagram
     of the R-Type game server and client architecture is available at 
     the following location: 
     https://drive.google.com/file/d/1nSUk1KHArsoXm9TfdPUM-eLnLMxiH3Nd/view?usp=sharing
+```
