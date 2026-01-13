@@ -24,6 +24,4 @@ Welcome to the R-Type wiki! Here you will find information about the R-Type proj
 
 **[Presentation project and accessibility](https://github.com/jeremyarmijo/R-Type/wiki/Presentation-project-and-accessibility)**
 
-
-- Comparative Study
-- Presentation project and accessibility
+**[Comparative Study](https://github.com/jeremyarmijo/R-Type/wiki/Comparative Study)**
