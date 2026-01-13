@@ -14,7 +14,7 @@ Welcome to the R-Type wiki! Here you will find information about the R-Type proj
 
 **[Network Client](https://github.com/jeremyarmijo/R-Type/wiki/Network-Client)**
 
-**[Engine-client](https://github.com/jeremyarmijo/R-Type/wiki/Engine-client)**
+**[Engine Client](https://github.com/jeremyarmijo/R-Type/wiki/Engine-Client)**
 
 ### Documentation general:
 
